@@ -8,7 +8,7 @@ class Settings(BaseSettings):
     app_name: str = "KnowledgePilot AI API"
     chunk_size: int = 1000
     chunk_overlap: int = 200
-    embedding_model: str = "gemini-embedding-001"
+    embedding_model: str = "groq-llama-embedding"
     retrieval_top_k: int = 4
     max_upload_size_mb: int = 25
     api_rate_limit_per_minute: int = 60

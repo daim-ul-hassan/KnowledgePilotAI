@@ -1,6 +1,6 @@
 import { Section } from "./Section";
 
-const trustBadges = ["Powered by Gemini AI", "LangChain", "FastAPI", "Next.js", "FAISS"];
+const trustBadges = ["Powered by Groq AI", "LangChain", "FastAPI", "Next.js", "FAISS"];
 
 export function TrustSection() {
   return (

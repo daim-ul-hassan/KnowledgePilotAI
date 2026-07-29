@@ -13,7 +13,7 @@ export function Hero() {
       <div className="absolute inset-x-0 top-0 -z-10 h-[700px] bg-[radial-gradient(circle_at_top,_rgba(34,211,238,0.18),_transparent_42%)]" />
       <div className="absolute right-0 top-24 -z-10 h-72 w-72 rounded-full bg-cyan-400/10 blur-3xl" />
       <div className="max-w-3xl">
-        <Badge tone="accent">Powered by Gemini AI</Badge>
+        <Badge tone="accent">Powered by Groq AI</Badge>
         <motion.h1
           initial={{ opacity: 0, y: 18 }}
           animate={{ opacity: 1, y: 0 }}
@@ -95,17 +95,15 @@ export function Hero() {
                 <span>Upload • Analyze • Export</span>
               </div>
               <div className="mt-4 space-y-3">
-                {["Annual report summary", "Legal brief comparison", "Study flashcards"].map(
-                  (item) => (
-                    <div
-                      key={item}
-                      className="flex items-center justify-between rounded-xl bg-slate-950/80 px-4 py-3"
-                    >
-                      <span className="text-sm text-slate-200">{item}</span>
-                      <span className="text-xs text-cyan-300">Ready</span>
-                    </div>
-                  )
-                )}
+                {["Annual report summary", "Legal brief comparison", "Study flashcards"].map((item) => (
+                  <div
+                    key={item}
+                    className="flex items-center justify-between rounded-xl bg-slate-950/80 px-4 py-3"
+                  >
+                    <span className="text-sm text-slate-200">{item}</span>
+                    <span className="text-xs text-cyan-300">Ready</span>
+                  </div>
+                ))}
               </div>
             </div>
           </div>
